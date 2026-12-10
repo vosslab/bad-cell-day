@@ -53,6 +53,11 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
   producers with a science background.
 - Connect human-world objects in the pitch to cellular counterparts. Use neon-noir imagery and
   sound. Keep the Boss brief and consider the tumor's hive mind as the reveal.
+- Put Neon noir in the genre line. Keep the current premise and use plain language in the story.
+- Use the space for the story and leave out the separate science section.
+- Use Hollywood one-page pitch guidance and write for producers with a science background.
+- Update the one-page PDF along with the pitch text and keep its current look.
+  Leave more space above each heading than between the heading and its paragraph.
 - Level 1 should show Isp using a wall switch, then Pac restoring a powered platform.
   Let the villain story and mechanics grow through the campaign.
 - I still feel the characters are a bit small in the actual game. The characters

@@ -30,6 +30,12 @@
   cargo tag, and distinguished the lab findings from the thesis's expected result.
 - Grounded the pitch's transit routes and VEGF cargo in cellular structures. Made the Boss a brief
   hive-mind reveal and developed the neon-noir tone.
+- Rewrote the character descriptions and story in direct language and added Neon noir to the
+  genre line. Used the one-page pitch guides to organize the story around the meeting, the heists,
+  and Cana's final decision.
+- Clarified the getaway and the tumor's order in *Return Fare*. Gem asks for another ride in the
+  closing scene. Updated the illustrated PDF in its existing layout.
+- Adjusted the pitch PDF's spacing so each heading sits closer to the text it introduces.
 
 ## 2026-11-15
 
