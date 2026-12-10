@@ -47,6 +47,12 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - Flesh out Gem and Cana as characters in their own right, with their love story at the center of
   the pitch.
 - Bring the thesis's expected outcome into the story's conclusion and overall message.
+- Use Atkinson for the pitch sheet and use the space on the page to develop the story.
+- For the film, make Cana the charismatic female lead and Gem her stoic male partner.
+- Use Cana's effect on cancer cell proliferation in the heist. Keep the prose plain for film
+  producers with a science background.
+- Connect human-world objects in the pitch to cellular counterparts. Use neon-noir imagery and
+  sound. Keep the Boss brief and consider the tumor's hive mind as the reveal.
 - Level 1 should show Isp using a wall switch, then Pac restoring a powered platform.
   Let the villain story and mechanics grow through the campaign.
 - I still feel the characters are a bit small in the actual game. The characters

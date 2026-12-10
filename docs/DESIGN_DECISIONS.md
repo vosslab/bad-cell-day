@@ -9,15 +9,19 @@ the reasoning a later reader needs. Guidance Neil Voss states belongs in
 
 ### Adapt Gem and Cana for film
 
-**Decision.** Set *Return Fare* inside an ovarian tumor and portray Gem and Cana as personified
-drugs with distinct personalities and a shared plan to run a ferry dock. A crime boss forces them
-to steal VEGF, and the pair stay loyal as the jobs get harder.
+**Decision.** Set *Return Fare* inside an ovarian tumor and tell it through Cana, a charismatic
+female ferry captain. She and Gem, her stoic partner, are personified drugs who plan to run a dock
+together at a capillary junction. The apparent crime boss is the tumor speaking through its cells
+to keep its core supplied with oxygen. It forces them to steal VEGF, and the pair stay loyal as the
+jobs get harder.
 
-**Why.** Gem's effect on DNA copying helps the first heist. In the second heist, the tumor cells
-have slowed after weeks around Cana, leaving Gem fewer chances to interfere. That fictional
-setback draws on the thesis proposal's question about changes in response to gemcitabine after
-prolonged canagliflozin exposure. At their dock, the couple keeps track of what worked in each place
-and how long Cana had been there. The romance comes through their choices on and between jobs.
+**Why.** Gem's effect on DNA copying helps the first heist. In the second, Cana sees the copying
+lines go quiet as the tumor cells divide less often, leaving Gem fewer chances to interfere. That
+fictional setback draws on the thesis proposal's question about changes in response to gemcitabine
+after prolonged canagliflozin exposure. At their dock, the couple keeps track of what worked in each
+place and how long Cana had been there. The romance comes through their choices on and between jobs.
+The neon route labels and the Boss's messages make navigation and chemical signaling visible on
+screen during the heist.
 
 **Consequence.** The film pitch owns the proposed heist and romance for the adaptation.
 

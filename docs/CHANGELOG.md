@@ -23,6 +23,14 @@
 - Tied the dock ending to the thesis's expected result by having Gem and Cana record how the two
   depots responded and keep the new timetable open to revision.
 - Synchronized shared style guides, tests, and repository support files from the starter template.
+- Switched the *Return Fare* PDF to Atkinson Hyperlegible Next and expanded the first ride, the
+  heist, and the reason Gem and Cana return the cargo.
+- Made Cana the charismatic female lead of *Return Fare*, with stoic Gem as her partner.
+- Made Cana's effect on cell division visible in the heist, clarified what she learns from the
+  cargo tag, and distinguished the lab findings from the thesis's expected result.
+- Grounded the pitch's transit routes and VEGF cargo in cellular structures. Made the Boss a brief
+  hive-mind reveal and developed the neon-noir tone.
+
 ## 2026-11-15
 
 ### Additions and New Features
