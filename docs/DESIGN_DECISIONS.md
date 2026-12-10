@@ -8,6 +8,21 @@ the reasoning a later reader needs. Guidance Neil Voss states belongs in
 `docs/active_plans/decisions/`. [PROPAGATED HEADER - ENTRIES BELOW ARE YOURS]
 <!-- VENDORED HEADER: END -->
 
+### Tie villain lore to play
+
+**Decision.** Give Gem and Cana a shared origin in the body's transit routes. Gem's pride in his DNA
+contraptions and Cana's grip on glucose fares give them reasons to keep setting traps together.
+
+**Why.** The story draws on Gem's boasts about his bridges and Cana's tolls and return trips. Their
+first rescue of each other echoes the teamwork Isp and Pac use to turn those traps around.
+
+Gem keeps the bubble gun because it holds an audience close. Cana keeps the boomerang because the
+return rewards patience and lets Cana run the toll from across the water.
+
+**Consequence.** The character profile gives future scenes a reference for their motives and voices.
+
+**Owner.** [GEM_AND_CANA.md](GEM_AND_CANA.md).
+
 ### Trial the physical Gem-loading opening in level_32
 
 **Decision.** Integrate the private dock-loading candidate into the existing level without changing

@@ -1,3 +1,11 @@
+## 2026-12-10
+
+### Additions and New Features
+
+- Added [GEM_AND_CANA.md](GEM_AND_CANA.md) with the villains' origins, personalities, and first
+  misadventure together, drawing on their existing art, dialogue, and abilities. The profiles
+  tell how each villain found a weapon that suited their personality.
+
 ## 2026-11-15
 
 ### Additions and New Features

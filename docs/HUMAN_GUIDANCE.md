@@ -33,6 +33,8 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
   skinny, and Pac should be fat and wide.
 - I want to see Gem and Cana in level 1 and throughout the game. Gem is purple and
   bearded, with DNA obstacles; Cana is green and clean-shaven, with glucose energy.
+- I want a Markdown document about the backstory, characteristics, and personality of our favorite
+  villains, Gem and Cana. Describe their weapons and how they decided those weapons suited them.
 - Level 1 should show Isp using a wall switch, then Pac restoring a powered platform.
   Let the villain story and mechanics grow through the campaign.
 - I still feel the characters are a bit small in the actual game. The characters
