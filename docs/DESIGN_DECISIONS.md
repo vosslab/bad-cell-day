@@ -1,12 +1,27 @@
 # Design decisions
 
 <!-- VENDORED HEADER: START -->
-
 Record each durable decision about how this code and repository are shaped, once it is settled, with
 the reasoning a later reader needs. Guidance Neil Voss states belongs in
 [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md), dated history in `docs/CHANGELOG.md`, open discussion in
 `docs/active_plans/decisions/`. [PROPAGATED HEADER - ENTRIES BELOW ARE YOURS]
 <!-- VENDORED HEADER: END -->
+
+### Adapt Gem and Cana for film
+
+**Decision.** Set *Return Fare* inside an ovarian tumor and portray Gem and Cana as personified
+drugs with distinct personalities and a shared plan to run a ferry dock. A crime boss forces them
+to steal VEGF, and the pair stay loyal as the jobs get harder.
+
+**Why.** Gem's effect on DNA copying helps the first heist. In the second heist, the tumor cells
+have slowed after weeks around Cana, leaving Gem fewer chances to interfere. That fictional
+setback draws on the thesis proposal's question about changes in response to gemcitabine after
+prolonged canagliflozin exposure. At their dock, the couple keeps track of what worked in each place
+and how long Cana had been there. The romance comes through their choices on and between jobs.
+
+**Consequence.** The film pitch owns the proposed heist and romance for the adaptation.
+
+**Owner.** [RETURN_FARE_PITCH.md](RETURN_FARE_PITCH.md).
 
 ### Tie villain lore to play
 

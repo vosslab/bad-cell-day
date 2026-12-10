@@ -35,6 +35,18 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
   bearded, with DNA obstacles; Cana is green and clean-shaven, with glucose energy.
 - I want a Markdown document about the backstory, characteristics, and personality of our favorite
   villains, Gem and Cana. Describe their weapons and how they decided those weapons suited them.
+- I want a one-page Hollywood pitch for a Gem and Cana love story with the tone of Grand Theft
+  Auto VI, where they're forced into a life of crime. Use plain language that Hollywood producers
+  and scientists can both read easily.
+- Bring aspects of my student's thesis proposal into the Gem and Cana pitch.
+- Set the heist among ovarian cancer cells and center it on Gem and Cana. Their love runs deep and
+  stays unquestioned. Keep the heist central and let bubbles and DNA stay in the background. Drop
+  the line that says the film is based on Bad Cell Day.
+- Gem and Cana are drugs. Bring their effects on cancer cells into the heist. Keep glucose use
+  with the cells.
+- Flesh out Gem and Cana as characters in their own right, with their love story at the center of
+  the pitch.
+- Bring the thesis's expected outcome into the story's conclusion and overall message.
 - Level 1 should show Isp using a wall switch, then Pac restoring a powered platform.
   Let the villain story and mechanics grow through the campaign.
 - I still feel the characters are a bit small in the actual game. The characters

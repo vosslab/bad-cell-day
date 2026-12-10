@@ -5,7 +5,24 @@
 - Added [GEM_AND_CANA.md](GEM_AND_CANA.md) with the villains' origins, personalities, and first
   misadventure together, drawing on their existing art, dialogue, and abilities. The profiles
   tell how each villain found a weapon that suited their personality.
+- Added [RETURN_FARE_PITCH.md](RETURN_FARE_PITCH.md), a one-page animated crime-romance pitch for
+  Gem and Cana.
 
+### Fixes and Maintenance
+
+- Revised the *Return Fare* pitch in plain language for film producers and scientists and updated
+  the one-page PDF.
+- Drew on an ovarian cancer thesis proposal for the depot heist and added a short note on the
+  question that inspired it.
+- Reworked *Return Fare* around a VEGF heist inside an ovarian tumor. Gem and Cana solve the missing
+  shipment together, and their bond carries them through the getaway.
+- Made Gem and Cana personified drugs whose effects on tumor cells change how the heist plays
+  out. The shipping tag gives the pair a concrete reason to return the VEGF.
+- Put their romance at the center of the pitch, with distinct personalities and a shared plan to
+  open a ferry dock.
+- Tied the dock ending to the thesis's expected result by having Gem and Cana record how the two
+  depots responded and keep the new timetable open to revision.
+- Synchronized shared style guides, tests, and repository support files from the starter template.
 ## 2026-11-15
 
 ### Additions and New Features
